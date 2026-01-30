@@ -221,14 +221,11 @@ section[data-testid="stFileUploader"] {
     /* Title */
     h1 {
         font-size: 1.6rem !important;
-        text-align: center;
-        line-height: 1.2;
     }
 
     /* Subtitle */
     p {
         font-size: 0.95rem !important;
-        text-align: center;
     }
 
     /* File uploader full width */
