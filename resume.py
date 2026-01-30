@@ -196,57 +196,6 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.markdown("""
-<style>
-
-/* ===== Global ===== */
-.block-container {
-    padding-top: 2rem;
-}
-
-/* ===== File Uploader ===== */
-section[data-testid="stFileUploader"] {
-    border-radius: 16px;
-    padding: 1rem;
-}
-
-/* ===== Mobile Fix ===== */
-@media (max-width: 768px) {
-
-    /* Reduce padding */
-    .block-container {
-        padding: 1rem !important;
-    }
-
-    /* Title */
-    h1 {
-        font-size: 1.6rem !important;
-    }
-
-    /* Subtitle */
-    p {
-        font-size: 0.95rem !important;
-    }
-
-    /* File uploader full width */
-    section[data-testid="stFileUploader"] {
-        width: 100% !important;
-    }
-
-    /* Buttons full width */
-    button {
-        width: 100% !important;
-    }
-
-    /* Remove extra empty cards */
-    div[data-testid="stVerticalBlock"] {
-        gap: 0.7rem !important;
-    }
-}
-
-</style>
-""", unsafe_allow_html=True)
-
 # ---------- HEADER ----------
 st.markdown('<div class="neon-title">📄 Resume Parser & Ranker</div>', unsafe_allow_html=True)
 st.markdown(
