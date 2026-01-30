@@ -12,7 +12,7 @@ import streamlit as st
 skillset_score = {
     'python': 2,
     'machine learning': 3,
-    'recommendation system': 3,
+    'javascript': 3,
     'pytorch': 2
 }
 
