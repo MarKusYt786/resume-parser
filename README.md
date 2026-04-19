@@ -1,4 +1,4 @@
-## 📄 Resume Parser
+## 📄 Resume Parser & Ranker
 
 # Sample Screenshots
 <img width="1906" height="847" alt="image" src="https://github.com/user-attachments/assets/0ce23ea1-df3e-4641-a1d8-8e14c3bb6a0c" />
